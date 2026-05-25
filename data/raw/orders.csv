@@ -1,0 +1,52 @@
+order_uuid,customer_uuid,order_date,items,currency,status,payment_method
+ORD-1001,CUST-003,2026-03-27 01:05:12,"[{""sku"": ""PROD-SHR"", ""quantity"": 4, ""unit_price"": 45.5}, {""sku"": ""PROD-BKB"", ""quantity"": 1, ""unit_price"": 39.99}]",USD,COMPLETED,STRIPE
+ORD-1002,CUST-001,2026-05-03 18:05:12,"[{""sku"": ""PROD-BKS"", ""quantity"": 4, ""unit_price"": 49.99}, {""sku"": ""PROD-PHN"", ""quantity"": 1, ""unit_price"": 799.99}, {""sku"": ""PROD-BKB"", ""quantity"": 1, ""unit_price"": 39.99}]",USD,COMPLETED,BANK_TRANSFER
+ORD-1003,CUST-007,2026-04-24 15:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 3, ""unit_price"": 150.0}, {""sku"": ""PROD-BKS"", ""quantity"": 1, ""unit_price"": 49.99}, {""sku"": ""PROD-PHN"", ""quantity"": 4, ""unit_price"": 799.99}]",CAD,COMPLETED,PAYPAL
+ORD-1004,CUST-007,2026-04-07 18:05:12,"[{""sku"": ""PROD-PHN"", ""quantity"": 1, ""unit_price"": 799.99}, {""sku"": ""PROD-BKB"", ""quantity"": 3, ""unit_price"": 39.99}, {""sku"": ""PROD-SHR"", ""quantity"": 2, ""unit_price"": 45.5}]",EUR,COMPLETED,PAYPAL
+ORD-1005,CUST-001,2026-04-29 13:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 4, ""unit_price"": 89.99}]",GBP,PENDING,CREDIT_CARD
+ORD-1006,CUST-0010,2026-03-30 06:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 4, ""unit_price"": 89.99}, {""sku"": ""PROD-PHN"", ""quantity"": 3, ""unit_price"": 799.99}, {""sku"": ""PROD-SHR"", ""quantity"": 2, ""unit_price"": 45.5}]",EUR,PENDING,CREDIT_CARD
+ORD-1007,CUST-004,2026-05-15 16:05:12,"[{""sku"": ""PROD-BKB"", ""quantity"": 3, ""unit_price"": 39.99}, {""sku"": ""PROD-CFM"", ""quantity"": 1, ""unit_price"": 150.0}, {""sku"": ""PROD-BLN"", ""quantity"": 4, ""unit_price"": 89.99}]",USD,COMPLETED,CREDIT_CARD
+ORD-1008,CUST-009,2026-05-03 22:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 3, ""unit_price"": 89.99}]",GBP,COMPLETED,PAYPAL
+ORD-1009,CUST-005,2026-05-06 21:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 3, ""unit_price"": 150.0}, {""sku"": ""PROD-BKB"", ""quantity"": 3, ""unit_price"": 39.99}]",GBP,CANCELLED,CREDIT_CARD
+ORD-1010,CUST-001,2026-04-06 11:05:12,"[{""sku"": ""PROD-BKS"", ""quantity"": 2, ""unit_price"": 49.99}, {""sku"": ""PROD-JNS"", ""quantity"": 3, ""unit_price"": 60.0}]",EUR,PENDING,STRIPE
+ORD-1011,CUST-004,2026-05-23 03:05:12,"[{""sku"": ""PROD-BKS"", ""quantity"": 2, ""unit_price"": 49.99}, {""sku"": ""PROD-SHR"", ""quantity"": 4, ""unit_price"": 45.5}]",EUR,COMPLETED,PAYPAL
+ORD-1012,CUST-0010,2026-04-08 22:05:12,"[{""sku"": ""PROD-SHR"", ""quantity"": 3, ""unit_price"": 45.5}, {""sku"": ""PROD-JNS"", ""quantity"": 3, ""unit_price"": 60.0}]",USD,COMPLETED,BANK_TRANSFER
+ORD-1013,CUST-008,2026-05-23 00:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 4, ""unit_price"": 89.99}]",USD,COMPLETED,PAYPAL
+ORD-1014,CUST-003,2026-05-03 03:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 3, ""unit_price"": 150.0}]",CAD,COMPLETED,STRIPE
+ORD-1015,CUST-009,2026-05-13 13:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 2, ""unit_price"": 89.99}, {""sku"": ""PROD-BKS"", ""quantity"": 2, ""unit_price"": 49.99}]",EUR,CANCELLED,STRIPE
+ORD-1016,CUST-004,2026-05-05 13:05:12,"[{""sku"": ""PROD-SHR"", ""quantity"": 1, ""unit_price"": 45.5}, {""sku"": ""PROD-LAP"", ""quantity"": 3, ""unit_price"": 1200.0}]",CAD,COMPLETED,BANK_TRANSFER
+ORD-1017,CUST-008,2026-05-15 17:05:12,"[{""sku"": ""PROD-LAP"", ""quantity"": 2, ""unit_price"": 1200.0}, {""sku"": ""PROD-SHR"", ""quantity"": 4, ""unit_price"": 45.5}]",USD,COMPLETED,STRIPE
+ORD-1018,CUST-005,2026-04-18 02:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 3, ""unit_price"": 150.0}, {""sku"": ""PROD-BKB"", ""quantity"": 3, ""unit_price"": 39.99}]",EUR,PENDING,BANK_TRANSFER
+ORD-1019,CUST-007,2026-04-24 17:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 3, ""unit_price"": 89.99}, {""sku"": ""PROD-SHR"", ""quantity"": 1, ""unit_price"": 45.5}, {""sku"": ""PROD-LAP"", ""quantity"": 1, ""unit_price"": 1200.0}]",EUR,PENDING,PAYPAL
+ORD-1020,CUST-005,2026-05-21 23:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 2, ""unit_price"": 150.0}, {""sku"": ""PROD-JNS"", ""quantity"": 3, ""unit_price"": 60.0}, {""sku"": ""PROD-BKB"", ""quantity"": 3, ""unit_price"": 39.99}]",GBP,COMPLETED,STRIPE
+ORD-1021,CUST-004,2026-05-13 04:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 2, ""unit_price"": 150.0}, {""sku"": ""PROD-BKB"", ""quantity"": 4, ""unit_price"": 39.99}]",EUR,COMPLETED,STRIPE
+ORD-1022,CUST-001,2026-05-20 12:05:12,"[{""sku"": ""PROD-BKB"", ""quantity"": 4, ""unit_price"": 39.99}]",USD,COMPLETED,CREDIT_CARD
+ORD-1023,CUST-007,2026-04-06 23:05:12,"[{""sku"": ""PROD-SHR"", ""quantity"": 2, ""unit_price"": 45.5}, {""sku"": ""PROD-BKS"", ""quantity"": 3, ""unit_price"": 49.99}, {""sku"": ""PROD-LAP"", ""quantity"": 2, ""unit_price"": 1200.0}]",GBP,COMPLETED,STRIPE
+ORD-1024,CUST-009,2026-05-24 06:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 1, ""unit_price"": 150.0}]",EUR,PENDING,BANK_TRANSFER
+ORD-1025,CUST-0010,2026-05-22 04:05:12,"[{""sku"": ""PROD-JNS"", ""quantity"": 2, ""unit_price"": 60.0}, {""sku"": ""PROD-SHR"", ""quantity"": 3, ""unit_price"": 45.5}, {""sku"": ""PROD-BKS"", ""quantity"": 4, ""unit_price"": 49.99}]",CAD,PENDING,STRIPE
+ORD-1026,CUST-008,2026-05-06 13:05:12,"[{""sku"": ""PROD-LAP"", ""quantity"": 4, ""unit_price"": 1200.0}, {""sku"": ""PROD-BKS"", ""quantity"": 4, ""unit_price"": 49.99}]",USD,COMPLETED,PAYPAL
+ORD-1027,CUST-0010,2026-05-01 05:05:12,"[{""sku"": ""PROD-PHN"", ""quantity"": 2, ""unit_price"": 799.99}, {""sku"": ""PROD-BKS"", ""quantity"": 1, ""unit_price"": 49.99}]",EUR,COMPLETED,BANK_TRANSFER
+ORD-1028,CUST-004,2026-05-15 14:05:12,"[{""sku"": ""PROD-BKS"", ""quantity"": 2, ""unit_price"": 49.99}]",EUR,COMPLETED,PAYPAL
+ORD-1029,CUST-009,2026-04-23 16:05:12,"[{""sku"": ""PROD-BKS"", ""quantity"": 3, ""unit_price"": 49.99}, {""sku"": ""PROD-JNS"", ""quantity"": 1, ""unit_price"": 60.0}, {""sku"": ""PROD-CFM"", ""quantity"": 1, ""unit_price"": 150.0}]",EUR,COMPLETED,PAYPAL
+ORD-1030,CUST-0010,2026-04-29 19:05:12,"[{""sku"": ""PROD-SHR"", ""quantity"": 1, ""unit_price"": 45.5}, {""sku"": ""PROD-BKB"", ""quantity"": 2, ""unit_price"": 39.99}]",EUR,COMPLETED,CREDIT_CARD
+ORD-1031,CUST-002,2026-05-11 19:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 2, ""unit_price"": 150.0}, {""sku"": ""PROD-BLN"", ""quantity"": 3, ""unit_price"": 89.99}, {""sku"": ""PROD-BKS"", ""quantity"": 1, ""unit_price"": 49.99}]",CAD,CANCELLED,BANK_TRANSFER
+ORD-1032,CUST-005,2026-05-22 14:05:12,"[{""sku"": ""PROD-BKS"", ""quantity"": 3, ""unit_price"": 49.99}, {""sku"": ""PROD-BKB"", ""quantity"": 4, ""unit_price"": 39.99}]",GBP,COMPLETED,CREDIT_CARD
+ORD-1033,CUST-003,2026-05-14 15:05:12,"[{""sku"": ""PROD-BKB"", ""quantity"": 3, ""unit_price"": 39.99}]",GBP,COMPLETED,PAYPAL
+ORD-1034,CUST-005,2026-03-30 06:05:12,"[{""sku"": ""PROD-JNS"", ""quantity"": 2, ""unit_price"": 60.0}]",CAD,COMPLETED,STRIPE
+ORD-1035,CUST-002,2026-04-29 04:05:12,"[{""sku"": ""PROD-SHR"", ""quantity"": 2, ""unit_price"": 45.5}]",CAD,COMPLETED,BANK_TRANSFER
+ORD-1036,CUST-002,2026-04-17 00:05:12,"[{""sku"": ""PROD-SHR"", ""quantity"": 3, ""unit_price"": 45.5}, {""sku"": ""PROD-PHN"", ""quantity"": 1, ""unit_price"": 799.99}]",EUR,COMPLETED,BANK_TRANSFER
+ORD-1037,CUST-008,2026-05-06 13:05:12,"[{""sku"": ""PROD-LAP"", ""quantity"": 4, ""unit_price"": 1200.0}]",CAD,COMPLETED,STRIPE
+ORD-1038,CUST-004,2026-03-31 20:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 3, ""unit_price"": 89.99}, {""sku"": ""PROD-SHR"", ""quantity"": 2, ""unit_price"": 45.5}]",CAD,CANCELLED,CREDIT_CARD
+ORD-1039,CUST-002,2026-05-15 09:05:12,"[{""sku"": ""PROD-BKS"", ""quantity"": 1, ""unit_price"": 49.99}]",CAD,CANCELLED,STRIPE
+ORD-1040,CUST-006,2026-04-04 20:05:12,"[{""sku"": ""PROD-BKS"", ""quantity"": 4, ""unit_price"": 49.99}, {""sku"": ""PROD-SHR"", ""quantity"": 3, ""unit_price"": 45.5}, {""sku"": ""PROD-CFM"", ""quantity"": 3, ""unit_price"": 150.0}]",CAD,PENDING,STRIPE
+ORD-1041,CUST-002,2026-04-17 12:05:12,"[{""sku"": ""PROD-LAP"", ""quantity"": 4, ""unit_price"": 1200.0}]",USD,PENDING,PAYPAL
+ORD-1042,CUST-002,2026-04-04 22:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 3, ""unit_price"": 89.99}, {""sku"": ""PROD-SHR"", ""quantity"": 3, ""unit_price"": 45.5}]",GBP,PENDING,PAYPAL
+ORD-1043,CUST-009,2026-05-12 05:05:12,"[{""sku"": ""PROD-BKB"", ""quantity"": 1, ""unit_price"": 39.99}]",CAD,PENDING,BANK_TRANSFER
+ORD-1044,CUST-006,2026-04-04 11:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 1, ""unit_price"": 150.0}, {""sku"": ""PROD-JNS"", ""quantity"": 3, ""unit_price"": 60.0}]",GBP,COMPLETED,CREDIT_CARD
+ORD-1045,CUST-008,2026-03-27 22:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 1, ""unit_price"": 150.0}, {""sku"": ""PROD-BKB"", ""quantity"": 3, ""unit_price"": 39.99}]",EUR,CANCELLED,CREDIT_CARD
+ORD-1046,CUST-003,2026-05-21 06:05:12,"[{""sku"": ""PROD-LAP"", ""quantity"": 4, ""unit_price"": 1200.0}]",USD,COMPLETED,PAYPAL
+ORD-1047,CUST-002,2026-05-15 06:05:12,"[{""sku"": ""PROD-LAP"", ""quantity"": 1, ""unit_price"": 1200.0}, {""sku"": ""PROD-BKS"", ""quantity"": 1, ""unit_price"": 49.99}, {""sku"": ""PROD-JNS"", ""quantity"": 3, ""unit_price"": 60.0}]",USD,COMPLETED,PAYPAL
+ORD-1048,CUST-007,2026-05-09 07:05:12,"[{""sku"": ""PROD-BLN"", ""quantity"": 1, ""unit_price"": 89.99}, {""sku"": ""PROD-SHR"", ""quantity"": 2, ""unit_price"": 45.5}]",USD,COMPLETED,PAYPAL
+ORD-1049,CUST-006,2026-04-01 22:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 3, ""unit_price"": 150.0}, {""sku"": ""PROD-SHR"", ""quantity"": 3, ""unit_price"": 45.5}, {""sku"": ""PROD-PHN"", ""quantity"": 2, ""unit_price"": 799.99}]",CAD,CANCELLED,PAYPAL
+ORD-1050,CUST-009,2026-05-08 03:05:12,"[{""sku"": ""PROD-CFM"", ""quantity"": 1, ""unit_price"": 150.0}, {""sku"": ""PROD-LAP"", ""quantity"": 4, ""unit_price"": 1200.0}]",EUR,PENDING,STRIPE
+ORD-1001,CUST-003,2026-03-27 01:05:12,"[{""sku"": ""PROD-SHR"", ""quantity"": 4, ""unit_price"": 45.5}, {""sku"": ""PROD-BKB"", ""quantity"": 1, ""unit_price"": 39.99}]",USD,COMPLETED,STRIPE

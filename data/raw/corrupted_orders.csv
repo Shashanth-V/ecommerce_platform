@@ -1,0 +1,4 @@
+order_uuid,customer_uuid,order_date,items,currency,status,payment_method
+ORD-ERR1,CUST-001,2026-05-15 12:00:00,malformed_json_string,USD,COMPLETED,PAYPAL
+ORD-ERR2,CUST-002,2026-05-16 12:00:00,"[{""sku"": ""PROD-LAP"", ""quantity"": 1, ""unit_price"": -50.0}]",USD,COMPLETED,CREDIT_CARD
+ORD-ERR3,CUST-NONE,2026-05-17 12:00:00,"[{""sku"": ""PROD-LAP"", ""quantity"": 1, ""unit_price"": 1200.0}]",USD,COMPLETED,CREDIT_CARD

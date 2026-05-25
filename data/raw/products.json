@@ -1,0 +1,58 @@
+[
+    {
+        "sku": "PROD-LAP",
+        "name": "Premium Laptop",
+        "category": "Electronics",
+        "price": 1200.0,
+        "stock_quantity": 45
+    },
+    {
+        "sku": "PROD-PHN",
+        "name": "Smartphone X",
+        "category": "Electronics",
+        "price": 799.99,
+        "stock_quantity": 120
+    },
+    {
+        "sku": "PROD-SHR",
+        "name": "Classic Cotton Shirt",
+        "category": "Apparel",
+        "price": 45.5,
+        "stock_quantity": 300
+    },
+    {
+        "sku": "PROD-JNS",
+        "name": "Slim Fit Jeans",
+        "category": "Apparel",
+        "price": 60.0,
+        "stock_quantity": 150
+    },
+    {
+        "sku": "PROD-BLN",
+        "name": "Woolen Blanket",
+        "category": "Home",
+        "price": 89.99,
+        "stock_quantity": 80
+    },
+    {
+        "sku": "PROD-CFM",
+        "name": "Espresso Coffee Maker",
+        "category": "Home",
+        "price": 150.0,
+        "stock_quantity": 25
+    },
+    {
+        "sku": "PROD-BKB",
+        "name": "Data Engineering Cookbook",
+        "category": "Books",
+        "price": 39.99,
+        "stock_quantity": 200
+    },
+    {
+        "sku": "PROD-BKS",
+        "name": "System Design Handbook",
+        "category": "Books",
+        "price": 49.99,
+        "stock_quantity": 180
+    }
+]

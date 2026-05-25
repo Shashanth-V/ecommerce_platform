@@ -1,0 +1,13 @@
+customer_uuid,name,email,region
+CUST-001,Customer 1,customer1@example.com,Asia
+CUST-002,Customer 2,customer2@example.com,North America
+CUST-003,Customer 3,customer3@example.com,South America
+CUST-004,Customer 4,customer4@example.com,South America
+CUST-005,Customer 5,customer5@example.com,South America
+CUST-006,Customer 6,customer6@example.com,South America
+CUST-007,Customer 7,customer7@example.com,Europe
+CUST-008,Customer 8,customer8@example.com,Asia
+CUST-009,Customer 9,customer9@example.com,North America
+CUST-0010,Customer 10,customer10@example.com,South America
+CUST-001,Customer 1,customer1@example.com,Asia
+CUST-011,Duplicate Email,customer2@example.com,Europe

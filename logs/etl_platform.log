@@ -1,0 +1,175 @@
+2026-05-25 18:11:09,006 - ecommerce_platform - INFO - Initializing database schema on sqlite:///:memory:
+2026-05-25 18:11:09,021 - ecommerce_platform - INFO - Successfully created all database tables
+2026-05-25 18:11:09,038 - ecommerce_platform - INFO - API Request: GET / - Status: 200 - Duration: 0.0041s
+2026-05-25 18:11:09,122 - ecommerce_platform - INFO - API Request: POST /customers - Status: 201 - Duration: 0.0658s
+2026-05-25 18:11:09,158 - ecommerce_platform - INFO - API Request: GET /customers - Status: 200 - Duration: 0.0099s
+2026-05-25 18:11:09,182 - ecommerce_platform - INFO - API Request: GET /customers/CUST-NOT-EXIST - Status: 404 - Duration: 0.0072s
+2026-05-25 18:11:13,310 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-25 18:11:13,315 - ecommerce_platform - CRITICAL - Database error encountered: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+NoneType: None
+2026-05-25 18:11:13,316 - ecommerce_platform - INFO - API Request: POST /products - Status: 500 - Duration: 4.1190s
+2026-05-25 18:11:17,876 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-25 18:11:17,878 - ecommerce_platform - CRITICAL - Database error encountered: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+NoneType: None
+2026-05-25 18:11:17,879 - ecommerce_platform - INFO - API Request: GET /analytics/kpis - Status: 500 - Duration: 4.1168s
+2026-05-25 18:11:17,912 - ecommerce_platform - INFO - Extracting customers from D:\ecommerce_platform\data\raw\customers.csv
+2026-05-25 18:11:17,953 - ecommerce_platform - INFO - Successfully extracted 12 customer records
+2026-05-25 18:11:17,956 - ecommerce_platform - INFO - Extracting products from D:\ecommerce_platform\data\raw\products.json
+2026-05-25 18:11:17,980 - ecommerce_platform - INFO - Successfully extracted 8 product records
+2026-05-25 18:11:17,986 - ecommerce_platform - INFO - Fetching currency exchange rates...
+2026-05-25 18:11:18,485 - ecommerce_platform - INFO - Successfully fetched live exchange rates
+2026-05-25 18:11:18,489 - ecommerce_platform - INFO - Extracting customers from D:\ecommerce_platform\data\raw\non_existent_file.csv
+2026-05-25 18:11:18,512 - ecommerce_platform - INFO - Extracting customers from C:\Users\shash\AppData\Local\Temp\pytest-of-shash\pytest-0\test_extract_schema_validation0\bad_customers.csv
+2026-05-25 18:11:18,536 - ecommerce_platform - ERROR - Schema validation failed for Customers. Missing columns: ['customer_uuid', 'name', 'email', 'region']
+2026-05-25 18:11:18,536 - ecommerce_platform - ERROR - Error extracting customers from bad_customers.csv: Schema validation failed for Customers. Missing columns: ['customer_uuid', 'name', 'email', 'region']
+2026-05-25 18:11:18,541 - ecommerce_platform - INFO - Loading 1 customers into database...
+2026-05-25 18:11:18,543 - ecommerce_platform - INFO - Customers successfully loaded
+2026-05-25 18:11:18,543 - ecommerce_platform - INFO - Loading 1 products into database...
+2026-05-25 18:11:18,545 - ecommerce_platform - INFO - Products successfully loaded
+2026-05-25 18:11:18,554 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: Customer should have been rolled back due to order FK violation
+assert <Customer(id=1, name='Temp', email='temp@temp.com')> is None
+2026-05-25 18:11:18,564 - ecommerce_platform - INFO - Transforming customers...
+2026-05-25 18:11:18,572 - ecommerce_platform - INFO - Customer transformation finished. Valid: 1, Rejected: 1
+2026-05-25 18:11:18,575 - ecommerce_platform - INFO - Transforming products...
+2026-05-25 18:11:18,578 - ecommerce_platform - WARNING - Rejecting product record due to validation error: 1 validation error for ProductRawSchema
+price
+  Value error, Price cannot be negative [type=value_error, input_value=-5.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error. Row data: {'sku': 'PROD-2', 'name': 'Item B', 'category': 'Electronics', 'price': -5.0, 'stock_quantity': 10}
+2026-05-25 18:11:18,579 - ecommerce_platform - WARNING - Rejecting product record due to validation error: 1 validation error for ProductRawSchema
+stock_quantity
+  Value error, Stock quantity cannot be negative [type=value_error, input_value=-1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error. Row data: {'sku': 'PROD-3', 'name': 'Item C', 'category': 'Electronics', 'price': 12.0, 'stock_quantity': -1}
+2026-05-25 18:11:18,579 - ecommerce_platform - INFO - Product transformation finished. Valid: 1, Rejected: 2
+2026-05-25 18:11:18,585 - ecommerce_platform - INFO - Transforming orders and decomposing order items...
+2026-05-25 18:11:18,590 - ecommerce_platform - INFO - Orders transformation completed. Valid: 1, Rejected: 0
+2026-05-25 18:11:18,592 - ecommerce_platform - WARNING - Dropping all database tables...
+2026-05-25 18:11:18,594 - ecommerce_platform - INFO - Successfully dropped all database tables
+2026-05-25 18:13:03,825 - ecommerce_platform - INFO - Initializing database schema on sqlite:///:memory:
+2026-05-25 18:13:03,832 - ecommerce_platform - INFO - Successfully created all database tables
+2026-05-25 18:13:03,838 - ecommerce_platform - INFO - API Request: GET / - Status: 200 - Duration: 0.0015s
+2026-05-25 18:13:03,868 - ecommerce_platform - INFO - API Request: POST /customers - Status: 201 - Duration: 0.0200s
+2026-05-25 18:13:03,882 - ecommerce_platform - INFO - API Request: GET /customers - Status: 200 - Duration: 0.0041s
+2026-05-25 18:13:03,893 - ecommerce_platform - INFO - API Request: GET /customers/CUST-NOT-EXIST - Status: 404 - Duration: 0.0038s
+2026-05-25 18:13:03,906 - ecommerce_platform - INFO - API Request: POST /products - Status: 201 - Duration: 0.0059s
+2026-05-25 18:13:03,933 - ecommerce_platform - INFO - API Request: GET /analytics/kpis - Status: 200 - Duration: 0.0141s
+2026-05-25 18:13:03,937 - ecommerce_platform - INFO - Extracting customers from D:\ecommerce_platform\data\raw\customers.csv
+2026-05-25 18:13:03,949 - ecommerce_platform - INFO - Successfully extracted 12 customer records
+2026-05-25 18:13:03,951 - ecommerce_platform - INFO - Extracting products from D:\ecommerce_platform\data\raw\products.json
+2026-05-25 18:13:03,952 - ecommerce_platform - INFO - Successfully extracted 8 product records
+2026-05-25 18:13:03,954 - ecommerce_platform - INFO - Fetching currency exchange rates...
+2026-05-25 18:13:04,433 - ecommerce_platform - INFO - Successfully fetched live exchange rates
+2026-05-25 18:13:04,435 - ecommerce_platform - INFO - Extracting customers from D:\ecommerce_platform\data\raw\non_existent_file.csv
+2026-05-25 18:13:04,472 - ecommerce_platform - INFO - Extracting customers from C:\Users\shash\AppData\Local\Temp\pytest-of-shash\pytest-1\test_extract_schema_validation0\bad_customers.csv
+2026-05-25 18:13:04,477 - ecommerce_platform - ERROR - Schema validation failed for Customers. Missing columns: ['customer_uuid', 'name', 'email', 'region']
+2026-05-25 18:13:04,477 - ecommerce_platform - ERROR - Error extracting customers from bad_customers.csv: Schema validation failed for Customers. Missing columns: ['customer_uuid', 'name', 'email', 'region']
+2026-05-25 18:13:04,481 - ecommerce_platform - INFO - Loading 1 customers into database...
+2026-05-25 18:13:04,483 - ecommerce_platform - INFO - Customers successfully loaded
+2026-05-25 18:13:04,483 - ecommerce_platform - INFO - Loading 1 products into database...
+2026-05-25 18:13:04,485 - ecommerce_platform - INFO - Products successfully loaded
+2026-05-25 18:13:04,493 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: (sqlite3.IntegrityError) FOREIGN KEY constraint failed
+[SQL: INSERT INTO orders (order_uuid, customer_id, order_date, total_amount, currency, exchange_rate_to_usd, status, payment_method, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('ORD-FAIL', 999999, '2026-05-15 12:00:00.000000', 100.0, 'USD', 1.0, 'COMPLETED', 'CREDIT_CARD', '2026-05-25 12:43:04.493041', '2026-05-25 12:43:04.493046')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-25 18:13:04,497 - ecommerce_platform - INFO - Transforming customers...
+2026-05-25 18:13:04,502 - ecommerce_platform - INFO - Customer transformation finished. Valid: 1, Rejected: 1
+2026-05-25 18:13:04,505 - ecommerce_platform - INFO - Transforming products...
+2026-05-25 18:13:04,507 - ecommerce_platform - WARNING - Rejecting product record due to validation error: 1 validation error for ProductRawSchema
+price
+  Value error, Price cannot be negative [type=value_error, input_value=-5.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error. Row data: {'sku': 'PROD-2', 'name': 'Item B', 'category': 'Electronics', 'price': -5.0, 'stock_quantity': 10}
+2026-05-25 18:13:04,508 - ecommerce_platform - WARNING - Rejecting product record due to validation error: 1 validation error for ProductRawSchema
+stock_quantity
+  Value error, Stock quantity cannot be negative [type=value_error, input_value=-1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error. Row data: {'sku': 'PROD-3', 'name': 'Item C', 'category': 'Electronics', 'price': 12.0, 'stock_quantity': -1}
+2026-05-25 18:13:04,515 - ecommerce_platform - INFO - Product transformation finished. Valid: 1, Rejected: 2
+2026-05-25 18:13:04,518 - ecommerce_platform - INFO - Transforming orders and decomposing order items...
+2026-05-25 18:13:04,522 - ecommerce_platform - INFO - Orders transformation completed. Valid: 1, Rejected: 0
+2026-05-25 18:13:04,524 - ecommerce_platform - WARNING - Dropping all database tables...
+2026-05-25 18:13:04,527 - ecommerce_platform - INFO - Successfully dropped all database tables
+2026-05-25 19:19:44,412 - ecommerce_platform - INFO - =========================================
+2026-05-25 19:19:44,440 - ecommerce_platform - INFO - =========================================
+2026-05-25 19:19:44,440 - ecommerce_platform - INFO - Extracting customers from D:\ecommerce_platform\data\raw\customers.csv
+2026-05-25 19:19:44,473 - ecommerce_platform - INFO - Successfully extracted 12 customer records
+2026-05-25 19:19:44,473 - ecommerce_platform - INFO - Extracting products from D:\ecommerce_platform\data\raw\products.json
+2026-05-25 19:19:44,482 - ecommerce_platform - INFO - Successfully extracted 8 product records
+2026-05-25 19:19:44,482 - ecommerce_platform - INFO - Extracting orders from D:\ecommerce_platform\data\raw\orders.csv
+2026-05-25 19:19:44,492 - ecommerce_platform - INFO - Successfully extracted 51 order records
+2026-05-25 19:19:44,492 - ecommerce_platform - INFO - Fetching currency exchange rates...
+2026-05-25 19:19:44,868 - ecommerce_platform - INFO - Successfully fetched live exchange rates
+2026-05-25 19:19:44,868 - ecommerce_platform - INFO - Transforming customers...
+2026-05-25 19:19:44,886 - ecommerce_platform - INFO - Customer transformation finished. Valid: 10, Rejected: 1
+2026-05-25 19:19:44,886 - ecommerce_platform - INFO - Transforming products...
+2026-05-25 19:19:44,888 - ecommerce_platform - INFO - Product transformation finished. Valid: 8, Rejected: 0
+2026-05-25 19:19:44,888 - ecommerce_platform - INFO - Transforming orders and decomposing order items...
+2026-05-25 19:19:44,922 - ecommerce_platform - INFO - Orders transformation completed. Valid: 50, Rejected: 0
+2026-05-25 19:19:44,922 - ecommerce_platform - INFO - Initializing database schema on sqlite:///D:/ecommerce_platform/ecommerce.db
+2026-05-25 19:19:44,997 - ecommerce_platform - INFO - Successfully created all database tables
+2026-05-25 19:19:44,997 - ecommerce_platform - INFO - Loading 10 customers into database...
+2026-05-25 19:19:45,015 - ecommerce_platform - INFO - Customers successfully loaded
+2026-05-25 19:19:45,015 - ecommerce_platform - INFO - Loading 8 products into database...
+2026-05-25 19:19:45,021 - ecommerce_platform - INFO - Products successfully loaded
+2026-05-25 19:19:45,022 - ecommerce_platform - INFO - Loading 50 orders into database...
+2026-05-25 19:19:45,229 - ecommerce_platform - INFO - Orders and OrderItems successfully loaded
+2026-05-25 19:19:45,235 - ecommerce_platform - INFO - =========================================
+2026-05-25 19:19:45,236 - ecommerce_platform - INFO - =========================================
+2026-05-25 19:19:45,237 - ecommerce_platform - INFO - Summary of loaded records: {'customers': 10, 'products': 8, 'orders': 50, 'order_items': 99}
+2026-05-25 19:20:06,032 - ecommerce_platform - INFO - =========================================
+2026-05-25 19:20:06,032 - ecommerce_platform - INFO - Starting E-Commerce ETL Pipeline Run...
+2026-05-25 19:20:06,032 - ecommerce_platform - INFO - =========================================
+2026-05-25 19:20:06,032 - ecommerce_platform - INFO - Extracting customers from D:\ecommerce_platform\data\raw\customers.csv
+2026-05-25 19:20:06,038 - ecommerce_platform - INFO - Successfully extracted 12 customer records
+2026-05-25 19:20:06,038 - ecommerce_platform - INFO - Extracting products from D:\ecommerce_platform\data\raw\products.json
+2026-05-25 19:20:06,039 - ecommerce_platform - INFO - Successfully extracted 8 product records
+2026-05-25 19:20:06,039 - ecommerce_platform - INFO - Extracting orders from D:\ecommerce_platform\data\raw\orders.csv
+2026-05-25 19:20:06,041 - ecommerce_platform - INFO - Successfully extracted 51 order records
+2026-05-25 19:20:06,041 - ecommerce_platform - INFO - Fetching currency exchange rates...
+2026-05-25 19:20:06,301 - ecommerce_platform - INFO - Successfully fetched live exchange rates
+2026-05-25 19:20:06,302 - ecommerce_platform - INFO - Transforming customers...
+2026-05-25 19:20:06,306 - ecommerce_platform - INFO - Customer transformation finished. Valid: 10, Rejected: 1
+2026-05-25 19:20:06,306 - ecommerce_platform - INFO - Transforming products...
+2026-05-25 19:20:06,308 - ecommerce_platform - INFO - Product transformation finished. Valid: 8, Rejected: 0
+2026-05-25 19:20:06,308 - ecommerce_platform - INFO - Transforming orders and decomposing order items...
+2026-05-25 19:20:06,337 - ecommerce_platform - INFO - Orders transformation completed. Valid: 50, Rejected: 0
+2026-05-25 19:20:06,337 - ecommerce_platform - INFO - Initializing database schema on sqlite:///D:/ecommerce_platform/ecommerce.db
+2026-05-25 19:20:06,340 - ecommerce_platform - INFO - Successfully created all database tables
+2026-05-25 19:20:06,340 - ecommerce_platform - INFO - Loading 10 customers into database...
+2026-05-25 19:20:06,356 - ecommerce_platform - INFO - Customers successfully loaded
+2026-05-25 19:20:06,356 - ecommerce_platform - INFO - Loading 8 products into database...
+2026-05-25 19:20:06,363 - ecommerce_platform - INFO - Products successfully loaded
+2026-05-25 19:20:06,363 - ecommerce_platform - INFO - Loading 50 orders into database...
+2026-05-25 19:20:06,586 - ecommerce_platform - INFO - Orders and OrderItems successfully loaded
+2026-05-25 19:20:06,591 - ecommerce_platform - INFO - =========================================
+2026-05-25 19:20:06,591 - ecommerce_platform - INFO - ETL Pipeline Completed Successfully!
+2026-05-25 19:20:06,591 - ecommerce_platform - INFO - =========================================
+2026-05-25 19:20:06,592 - ecommerce_platform - INFO - Summary of loaded records: {'customers': 10, 'products': 8, 'orders': 50, 'order_items': 99}
+2026-05-25 19:22:45,146 - ecommerce_platform - INFO - Starting up API application...
+2026-05-25 19:22:45,146 - ecommerce_platform - INFO - Initializing database schema on sqlite:///D:/ecommerce_platform/ecommerce.db
+2026-05-25 19:22:45,149 - ecommerce_platform - INFO - Successfully created all database tables
+2026-05-25 19:23:11,620 - ecommerce_platform - INFO - API Request: GET /docs - Status: 200 - Duration: 0.0007s
+2026-05-25 19:23:12,097 - ecommerce_platform - INFO - API Request: GET /openapi.json - Status: 200 - Duration: 0.0816s
+2026-05-25 19:25:00,318 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: 'AnalyticsService' object has no attribute 'get_kpis'
+2026-05-25 19:25:51,833 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: 'AnalyticsService' object has no attribute 'get_monthly_revenue'
+2026-05-25 19:25:51,842 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: 'AnalyticsService' object has no attribute 'get_top_products'
+2026-05-25 19:25:51,857 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: 'AnalyticsService' object has no attribute 'get_customer_retention'
+2026-05-25 19:25:51,866 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: name 'Order' is not defined
+2026-05-25 19:26:40,205 - ecommerce_platform - ERROR - Transaction failed, transaction rolled back: name 'Order' is not defined
